@@ -1,0 +1,44 @@
+.container {
+  width: 100%;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative; /* This serves as the anchor point */
+  display: inline-block;
+  max-width: 100%;
+}
+
+.object {
+  width: 280px;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.img {
+  width: 90%;
+  height: auto;
+  margin-left: -25%;
+  min-height: 300px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    min-height: auto;
+    justify-content: flex-start;
+  }
+
+  .object {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (min-width: 1024px) {
+   
+}
+
+@media (min-width: 1280px) {
+    
+}
