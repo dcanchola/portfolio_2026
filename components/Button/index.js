@@ -8,7 +8,7 @@ export default function Button({
   ...props
 }) {
   return (
-    <div className='ff-nunito-sans'>
+    <div className='ff-poppins'>
       <a
         href={href}
         className={`${styles.btn} md:text-md lg:text-xl`}

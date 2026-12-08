@@ -19,7 +19,7 @@ const getBlueDiamondRatio = (svgText: string): OutlineSize | null => {
 
   try {
     const tempSvg = tempContainer.querySelector('svg') as SVGSVGElement | null;
-    const tempBlueDiamond = tempSvg?.querySelector('#blue_diamond') as SVGGraphicsElement | null;
+    const tempBlueDiamond = tempSvg?.querySelector('#aqua_diamond') as SVGGraphicsElement | null;
 
     if (!tempSvg || !tempBlueDiamond) return null;
 

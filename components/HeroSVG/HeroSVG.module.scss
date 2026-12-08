@@ -14,6 +14,8 @@
   height: auto;
   max-width: 100%;
   object-fit: contain;
+  /* Revealed by useAnimateDiamonds once the diamonds are hidden, to avoid a flash */
+  visibility: hidden;
 }
 
 .img {

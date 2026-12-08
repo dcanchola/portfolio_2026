@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
-import { Josefin_Slab, Nunito_Sans } from "next/font/google";
+import { Prata, Poppins } from "next/font/google";
 import "./globals.scss";
 
-const josefinSlab = Josefin_Slab({
-  variable: "--font-josefin-slab",
+const prata = Prata({
+  variable: "--font-prata",
+  weight: "400",
   subsets: ["latin"],
 });
 
-const nunitoSans = Nunito_Sans({
-  variable: "--font-nunito-sans",
+const poppins = Poppins({
+  variable: "--font-poppins",
+  weight: ["300", "400", "500", "600", "700"],
   subsets: ["latin"],
 });
 
@@ -27,7 +29,7 @@ export default function RootLayout({
       lang="en"
       className='h-full antialiased'
     >
-      <body className={`min-h-full flex flex-col ${josefinSlab.variable} ${nunitoSans.variable}`}>{children}</body>
+      <body className={`min-h-full flex flex-col ${prata.variable} ${poppins.variable}`}>{children}</body>
     </html>
   );
 }

@@ -1,0 +1,61 @@
+.card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.5s ease-out, transform 1.5s ease-out;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.imgContainer {
+  overflow: hidden;
+}
+
+.background {
+  position: relative;
+  overflow: hidden;
+  background: #D0CAD0;
+}
+
+.triangle {
+  position: absolute;
+  inset: 0;
+  background: #B5AEB5;
+  --tri-x: 100%;
+  --tri-y: 100%;
+}
+
+.top-left {
+  clip-path: polygon(0 0, var(--tri-x) 0, 0 var(--tri-y));
+}
+
+.top-right {
+  clip-path: polygon(100% 0, 100% var(--tri-y), calc(100% - var(--tri-x)) 0);
+}
+
+.bottom-left {
+  clip-path: polygon(0 100%, 0 calc(100% - var(--tri-y)), var(--tri-x) 100%);
+}
+
+.bottom-right {
+  clip-path: polygon(100% 100%, calc(100% - var(--tri-x)) 100%, 100% calc(100% - var(--tri-y)));
+}
+
+.image {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  filter: drop-shadow(4px 4px 5px #737373);
+  cursor: pointer;
+  transition: transform 0.7s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
