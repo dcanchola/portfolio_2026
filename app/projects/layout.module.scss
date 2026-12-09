@@ -1,0 +1,49 @@
+$fade-delay: 0.2s;
+$line-fade-delay: 0.4s;
+$fade-duration: 0.7s;
+$line-duration: 0.5s;
+
+.diamondLeft,
+.diamondRight {
+  animation: fade-in $fade-duration ease-out $fade-delay both;
+}
+
+.lineLeft,
+.lineRight {
+  animation: draw-line $line-duration ease-out $line-fade-delay both;
+}
+
+.lineLeft {
+  transform-origin: right;
+}
+
+.lineRight {
+  transform-origin: left;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes draw-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .diamondLeft,
+  .diamondRight,
+  .lineLeft,
+  .lineRight {
+    animation: none;
+  }
+}

@@ -1,23 +1,33 @@
+// Returns whether the ref'd element is in view. By default it stays true after the first time
+// (once: true); pass once: false to keep tracking as it enters and leaves.
 import { RefObject, useEffect, useState } from 'react';
 
-export const useInView = (ref: RefObject<HTMLElement | null>, threshold = 0.15) => {
-  const [inView, setInView] = useState(false);
+type UseInViewOptions = {
+  threshold?: number,
+  rootMargin?: string,
+  once?: boolean,
+  initialInView?: boolean,
+}
+
+export const useInView = (
+  ref: RefObject<HTMLElement | null>,
+  { threshold = 0.15, rootMargin = '0px', once = true, initialInView = false }: UseInViewOptions = {}
+) => {
+  const [inView, setInView] = useState(initialInView);
 
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
 
     const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        setInView(true);
-        observer.disconnect();
-      }
-    }, { threshold });
+      setInView(entry.isIntersecting);
+      if (once && entry.isIntersecting) observer.disconnect();
+    }, { threshold, rootMargin });
 
     observer.observe(element);
 
     return () => observer.disconnect();
-  }, [ref, threshold]);
+  }, [ref, threshold, rootMargin, once]);
 
   return inView;
 };

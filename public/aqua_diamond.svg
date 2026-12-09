@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 189 189" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-19448.69297,-1581.144542)">
+        <g transform="matrix(1,0,0,1,0,3.411845)">
+            <g id="aqua_diamond" transform="matrix(0.107497,0,0,1.016401,19267.94285,-3930.021537)">
+                <g id="_-Rectangle-" serif:id="(Rectangle)" transform="matrix(0.918618,-0.097155,0.918618,0.097155,-6950.686216,5292.300465)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:url(#_Linear1);"/>
+                </g>
+                <g id="_-Rectangle-1" serif:id="(Rectangle)" transform="matrix(-0.918618,0.097155,-0.918618,-0.097155,12066.210911,5730.822502)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:url(#_Linear2);"/>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(908.429212,-1310.622996,1310.622996,908.429212,3427.235226,6923.58251)"><stop offset="0" style="stop-color:rgb(37,145,178);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(197,200,229);stop-opacity:1"/></linearGradient>
+        <linearGradient id="_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(690.714742,-1065.19135,1065.19135,690.714742,3505.993102,6742.325917)"><stop offset="0" style="stop-color:rgb(186,192,237);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(17,137,153);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

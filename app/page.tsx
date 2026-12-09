@@ -1,39 +1,63 @@
 "use client";
 import { useRef } from 'react';
+import Navigation from '@/components/Navigation';
 import Button from '@/components/Button';
 import HeroSVG from '@/components/HeroSVG';
 import { useAnimateDiamonds } from './hooks/useAnimateDiamonds';
 import { useOutlineDiamondSize } from './hooks/useOutlineDiamondSize';
 import { useInView } from './hooks/useInView';
-import ProjectCard from '@/components/ProjectCard';
+import ProjectCard, { type ProjectCardProps } from '@/components/ProjectCard';
 
 export default function Home() {
   const containerRef = useRef<HTMLDivElement>(null);
   const outlineSize = useOutlineDiamondSize(containerRef);
   const portfolioRef = useRef<HTMLElement>(null);
   const portfolioInView = useInView(portfolioRef);
+  const heroRef = useRef<HTMLElement>(null);
 
-  const projectCards = [
+  const navigation = [
     {
-      title: 'GSAP-Powered Feature Pages',
-      description: 'Sprout Social | 2024',
+      text: 'HELLO',
+      url: '/',
+    },
+    {
+      text: 'PORTFOLIO',
+      url: '#portfolio',
+    },
+    {
+      text: 'RESUME',
+      url: '#resume',
+    },
+    {
+      text: 'CONTACT',
+      url: '#contact',
+    },
+  ];
+
+  const projectCards: Omit<ProjectCardProps, 'visible' | 'index'>[] = [
+    {
+      title: 'Sprout Social Homepage',
+      description: 'Sprout Social | 2025',
       imageUrl: '/project1_img.png',
       categories: ['NextJS', 'GSAP'],
       bgCorner: 'top-right',
+      href: 'sprout-homepage',
     },
     {
-      title: 'Scalable NextJS Template Engine',
+      title: 'NextJS Template Engine',
       description: 'Sprout Social | 2026',
       imageUrl: '/project2_img.png',
       categories: ['NextJS'],
       bgCorner: 'bottom-right',
+      href: 'nextjs-template-engine',
     },
     {
-      title: 'Project 3',
-      description: 'Description for Project 3',
+      title: '2026 Year in Review',
+      description: 'Sprout Social | 2026',
       imageUrl: '/project3_img.png',
       categories: ['NextJS'],
       bgCorner: 'bottom-left',
+      href: '2026-year-in-review',
     }
   ];
 
@@ -43,18 +67,19 @@ export default function Home() {
     <div className="flex flex-col flex-1 font-sans"> 
       <main className='w-full h-full'>
         <div className='bg-[#F4F5F5] overflow-hidden'>
+          <Navigation items={navigation} lightSectionRef={heroRef}></Navigation>
           {/* Hero Section */}
-          <section className='max-w-7xl m-auto md:px-10 py-[24px] sm:py-[80px] lg:py-[120px] xl:py-[140px]'>
+          <section ref={heroRef} className='max-w-7xl m-auto md:px-10 py-[24px] sm:py-[80px] lg:py-[120px] xl:py-[140px]'>
             <div className='grid grid-cols-4 md:grid-cols-12 md:gap-6 md:gap-0 sm:pt-[80px] md:pt-[0px]'>
               <div className='col-span-4 md:col-span-8 order-2 md:order-1'>
                 <HeroSVG ref={containerRef} />
               </div>
               <div className='col-span-4 md:col-span-4 md:col-start-9 flex items-center justify-end text-[#434343] order-1 md:order-2'>
                 <div className='pr-8 py-5 md:pr-0 relative opacity-100 starting:opacity-0 transition-opacity duration-[2s] ease-out'>
-                  <h1 className='ff-prata text-5xl xl:text-8xl lg:text-7xl md:text-5xl text-right'>DANIELLE<br/>CANCHOLA</h1>
-                  <p className='ff-poppins text-l xl:text-3xl lg:text-2xl md:text-t l text-right pt-4 pl-10 max-w-[70%] md:max-w-[100%] ml-auto'>Hi! I'm a front-end web engineer based in Chicago, IL.</p>
+                  <h1 className='ff-prata text-5xl xl:text-[84px] lg:text-7xl md:text-5xl text-right'>DANIELLE<br/>CANCHOLA</h1>
+                  <p className='ff-poppins text-l xl:text-[26px] lg:text-2xl md:text-t l text-right pt-4 pl-10 xl:pl-16 max-w-[70%] md:max-w-[100%] ml-auto'>Hi! I'm a front-end web engineer based in Chicago, IL.</p>
                   <div className='pt-10 pl-10 flex justify-end'>
-                    <Button variant='primary' href='#portfolio'>VIEW PORTFOLIO</Button>
+                    <Button href='#portfolio'>VIEW PORTFOLIO</Button>
                   </div>
                 </div>
               </div>
@@ -63,10 +88,10 @@ export default function Home() {
           {/* Portfolio Section */}
           <section id='portfolio' ref={portfolioRef} className='bg-[#7A6C82]'>
             <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-20'>
-              <h1 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-20 text-2xl md:text-3xl lg:text-4xl'>FEATURED WORK</h1>
+              <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-20 text-2xl md:text-3xl lg:text-4xl'>FEATURED WORK</h2>
               <div className='grid grid-cols-4 sm:grid-cols-12 gap-6'>
                 {projectCards.map((project, index) => (
-                  <ProjectCard title={project.title} description={project.description} imageUrl={project.imageUrl} categories={project.categories} key={index} bgCorner={project.bgCorner} visible={portfolioInView} index={index} />
+                  <ProjectCard title={project.title} description={project.description} imageUrl={project.imageUrl} categories={project.categories} key={index} bgCorner={project.bgCorner} href={project.href} visible={portfolioInView} index={index} />
                 ))}
               </div>
             </div>
@@ -74,14 +99,14 @@ export default function Home() {
           {/* Resume Section */}
           <section className='bg-[#3E3B51]'>
             <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-25 grid sm:grid-cols-12'>
-              <h1 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-25 text-left text-2xl md:text-3xl lg:text-4xl col-start-2 col-span-10'>RESUME</h1>
-              <div className='grid grid-cols-4 sm:grid-cols-12 gap-6 text-white ff-poppins col-start-2 col-span-10'>
+              <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-25 text-left text-2xl md:text-3xl lg:text-4xl col-start-2 col-span-10'>RESUME</h2>
+              <div className='grid grid-cols-4 sm:grid-cols-12 gap-[32px] text-white ff-poppins col-start-2 col-span-10'>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
                   <div className='col-span-2'>
-                    <p className='font-semibold'>2022 - Present</p>
+                    <p className='font-medium'>2022 - Present</p>
                   </div>
-                  <div className='col-span-9 pb-8'>
-                    <p className='pb-4 text-lg font-semibold'>Core Web Engineer&nbsp;&nbsp;◆&nbsp;&nbsp;Sprout Social</p>
+                  <div className='col-span-9'>
+                    <p className='pb-4 text-lg font-medium'>Core Web Engineer&nbsp;&nbsp;◆&nbsp;&nbsp;Sprout Social</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Drove front-end implementation of a marketing site homepage redesign, collaborating with cross-functional teams to achieve 81% trial and 20% demo conversion rates</li>
                       <li className='pb-2 leading-[1.6]'>Developed reusable template engine to support a large-scale suite of integration pages, enabling scalable page creation and accelerating rollout.</li>
@@ -93,10 +118,10 @@ export default function Home() {
                 </div>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
                   <div className='col-span-2'>
-                    <p className='font-semibold'>2017 - 2022</p>
+                    <p className='font-medium'>2017 - 2022</p>
                   </div>
-                  <div className='col-span-9 pb-8'>
-                    <p className='pb-4 text-lg font-semibold'>Senior Interactive Developer&nbsp;&nbsp;◆&nbsp;&nbsp;TBWA\WorldHealth</p>
+                  <div className='col-span-9'>
+                    <p className='pb-4 text-lg font-medium'>Senior Interactive Developer&nbsp;&nbsp;◆&nbsp;&nbsp;TBWA\WorldHealth</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Developed and maintained client websites, web applications, and digital marketing assets for large-scale pharmaceutical campaigns and conferences</li>
                       <li className='pb-2 leading-[1.6]'>Utilized HTML, CSS, Javascript, and JS frameworks to replicate pixel-perfect design mockups</li>
@@ -108,10 +133,10 @@ export default function Home() {
                 </div>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
                   <div className='col-span-2'>
-                    <p className='font-semibold'>2017</p>
+                    <p className='font-medium'>2017</p>
                   </div> 
-                  <div className='col-span-9 pb-8'>
-                    <p className='pb-4 text-lg font-semibold'>Communication Technology Intern&nbsp;&nbsp;◆&nbsp;&nbsp;The Walt Disney Company</p>
+                  <div className='col-span-9'>
+                    <p className='pb-4 text-lg font-medium'>Communication Technology Intern&nbsp;&nbsp;◆&nbsp;&nbsp;The Walt Disney Company</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Provided technology support for Walt Disney Parks & Resorts Public Aﬀairs, including web, content management systems, and intranet</li>
                       <li className='pb-2 leading-[1.6]'>Posted content to WDP&R intranet, ensuring sites were up-to-date</li>
@@ -121,24 +146,27 @@ export default function Home() {
                 </div>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
                   <div className='col-span-2'>
-                    <p className='font-semibold'>2016</p>
+                    <p className='font-medium'>2016</p>
                   </div>
                   <div className='col-span-9'>
-                    <p className='pb-4 text-lg font-semibold'>Web Developer Intern&nbsp;&nbsp;◆&nbsp;&nbsp;Leo Burnett</p>
+                    <p className='pb-4 text-lg font-medium'>Web Developer Intern&nbsp;&nbsp;◆&nbsp;&nbsp;Leo Burnett</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Developed internal and external client websites using CMS and templating engines</li>
                       <li>Produced wireframes and UI prototypes for internal web projects with an Agile approach</li>
                     </ul>
                   </div>
                 </div>
+                <div className='col-span-4 sm:col-span-12'>
+                  <a href="/Danielle_Canchola_Resume.pdf" className='underline text-[#8acfd3]'>View PDF version</a>
+                </div>
               </div>
             </div>
           </section>
           {/* Contact Section */}
-          <section className='bg-[#2c293e] py-40'>
+          <section className='bg-[#2c293e] py-[80px]'>
             <div className='max-w-7xl m-auto text-white text-center'>
-              <h1 className='ff-prata text-4xl md:text-5xl lg:text-6xl pb-4'>LET'S CONNECT</h1>
-              <p className='ff-poppins text-2xl'>Drop me a line via <a href='mailto:decanchola@gmail.com' className='text-[#BB7AFF] underline'>email</a> or check out my social networks below!</p>
+              <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-6 text-2xl md:text-3xl lg:text-4xl'>LET'S CONNECT</h2>
+              <p className='ff-poppins text-lg'>Drop me a line via <a href='mailto:decanchola@gmail.com' className='text-[#8acfd3] underline'>email</a> or check out my social networks below:</p>
             </div>
           </section>
         </div>

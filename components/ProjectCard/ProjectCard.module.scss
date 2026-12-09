@@ -19,15 +19,25 @@
 .background {
   position: relative;
   overflow: hidden;
-  background: #D0CAD0;
+  background: #b6b1b9;
+  transition: background-color 0.7s;
+
+  &:hover {
+    background: #D0CAD0;
+  }
 }
 
 .triangle {
   position: absolute;
   inset: 0;
-  background: #B5AEB5;
+  background: #9c939d;
+  transition: background-color 0.7s;
   --tri-x: 100%;
   --tri-y: 100%;
+
+  .background:hover & {
+    background: #b4a9b5;
+  }
 }
 
 .top-left {
