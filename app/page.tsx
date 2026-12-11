@@ -66,10 +66,10 @@ export default function Home() {
   return (
     <div className="flex flex-col flex-1 font-sans"> 
       <main className='w-full h-full'>
-        <div className='bg-[#F4F5F5] overflow-hidden'>
+        <div className='bg-[#F4F5F5] lg:overflow-hidden'>
           <Navigation items={navigation} lightSectionRef={heroRef}></Navigation>
           {/* Hero Section */}
-          <section ref={heroRef} className='max-w-7xl m-auto md:px-10 py-[24px] sm:py-[80px] lg:py-[120px] xl:py-[140px]'>
+          <section ref={heroRef} className='max-w-7xl m-auto md:px-10 py-[24px] sm:py-[80px] md:pt-[120px] lg:py-[120px] xl:py-[140px]'>
             <div className='grid grid-cols-4 md:grid-cols-12 md:gap-6 md:gap-0 sm:pt-[80px] md:pt-[0px]'>
               <div className='col-span-4 md:col-span-8 order-2 md:order-1'>
                 <HeroSVG ref={containerRef} />
@@ -97,7 +97,7 @@ export default function Home() {
             </div>
           </section>
           {/* Resume Section */}
-          <section className='bg-[#3E3B51]'>
+          <section id='resume' className='bg-[#3E3B51]'>
             <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-25 grid sm:grid-cols-12'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-25 text-left text-2xl md:text-3xl lg:text-4xl col-start-2 col-span-10'>RESUME</h2>
               <div className='grid grid-cols-4 sm:grid-cols-12 gap-[32px] text-white ff-poppins col-start-2 col-span-10'>
@@ -163,7 +163,7 @@ export default function Home() {
             </div>
           </section>
           {/* Contact Section */}
-          <section className='bg-[#2c293e] py-[80px]'>
+          <section id='contact' className='bg-[#2c293e] py-[80px]'>
             <div className='max-w-7xl m-auto text-white text-center'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-6 text-2xl md:text-3xl lg:text-4xl'>LET'S CONNECT</h2>
               <p className='ff-poppins text-lg'>Drop me a line via <a href='mailto:decanchola@gmail.com' className='text-[#8acfd3] underline'>email</a> or check out my social networks below:</p>
