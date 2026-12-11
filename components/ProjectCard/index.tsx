@@ -24,7 +24,7 @@ export default function ProjectCard({
 }: ProjectCardProps) {
     return (
         <div
-            className={`col-span-4 text-white ff-poppins ${styles.card} ${visible ? styles.visible : ''}`}
+            className={`col-span-6 text-white ff-poppins ${styles.card} ${visible ? styles.visible : ''}`}
             style={{ transitionDelay: `${index * 300}ms` }}
         >
             <div className={`p-[24px] ${styles.background}`}>

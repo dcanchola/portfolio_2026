@@ -2,6 +2,8 @@
 import { RefObject, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 
+const NAV_GAP = 40;
+
 interface NavigationItem {
     text: string,
     url: string,
@@ -16,6 +18,16 @@ type NavigationProps = {
 export default function Navigation({items, lightSectionRef}: NavigationProps) {
     const itemRefs = useRef<(HTMLLIElement | null)[]>([]);
     const [inverted, setInverted] = useState<boolean[]>([]);
+    const [heroHeight, setHeroHeight] = useState(0);
+
+    useEffect(() => {
+        const section = lightSectionRef?.current;
+        if (!section) return;
+
+        const observer = new ResizeObserver(() => setHeroHeight(section.offsetHeight));
+        observer.observe(section);
+        return () => observer.disconnect();
+    }, [lightSectionRef]);
 
     useEffect(() => {
         if (!lightSectionRef) return;
@@ -47,9 +59,9 @@ export default function Navigation({items, lightSectionRef}: NavigationProps) {
     }, [lightSectionRef]);
 
     return (
-        <ul className='flex flex-wrap w-[120px] lg:fixed bottom-[40px] right-[1%] border-r-2 border-[#7B7B7B] pr-4'>
+        <ul style={{ top: heroHeight - NAV_GAP }} className='flex flex-wrap w-[120px] lg:fixed lg:-translate-y-full right-[1%]'>
             {items.map((item, i) => (
-                <li key={item.text} ref={(el) => { itemRefs.current[i] = el; }} className='text-right w-full'>
+                <li key={item.text} ref={(el) => { itemRefs.current[i] = el; }} className={`text-right w-full pr-4 border-r-2 transition-colors duration-300 ${inverted[i] ? 'lg:border-white border-[#7B7B7B]' : 'border-[#7B7B7B]'}`}>
                     <Link href={item.url} className={`transition-colors duration-300 ${inverted[i] ? 'lg:text-white text-[#6B6B6B]' : 'text-[#6B6B6B]'}`}>{item.text}</Link>
                 </li>
             ))}
