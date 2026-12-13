@@ -66,28 +66,28 @@ export default function Home() {
   return (
     <div className="flex flex-col flex-1 font-sans"> 
       <main className='w-full h-full'>
-        <div className='bg-[#F4F5F5] lg:overflow-hidden'>
-          <Navigation items={navigation} lightSectionRef={heroRef}></Navigation>
+        <div className='bg-[#F4F5F5] lg:overflow-clip'>
           {/* Hero Section */}
-          <section ref={heroRef} className='max-w-7xl m-auto md:px-10 py-[24px] sm:py-[80px] md:pt-[120px] lg:py-[120px] xl:py-[140px]'>
-            <div className='grid grid-cols-4 md:grid-cols-12 md:gap-6 md:gap-0 sm:pt-[80px] md:pt-[0px]'>
+          <section ref={heroRef} className='max-w-7xl m-auto md:px-10 py-[24px] pb-[80px] sm:py-[80px] md:pt-[120px] md:pb-[144px] lg:py-[88px] lg:px-[140px] hero-section'>
+            <div className='grid grid-cols-4 md:grid-cols-12 md:gap-6 md:gap-0 pt-[70px] sm:pt-[80px] md:pt-[0px]'>
               <div className='col-span-4 md:col-span-8 order-2 md:order-1'>
                 <HeroSVG ref={containerRef} />
               </div>
-              <div className='col-span-4 md:col-span-4 md:col-start-9 flex items-center justify-end text-[#434343] order-1 md:order-2'>
+              <div className='col-span-4 md:col-span-4 md:col-start-9 flex items-center justify-end text-[#434343] order-1 md:order-2 -mb-[90px] md:-mb-[0px]'>
                 <div className='pr-8 py-5 md:pr-0 relative opacity-100 starting:opacity-0 transition-opacity duration-[2s] ease-out'>
-                  <h1 className='ff-prata text-5xl xl:text-[84px] lg:text-7xl md:text-5xl text-right'>DANIELLE<br/>CANCHOLA</h1>
-                  <p className='ff-poppins text-l xl:text-[26px] lg:text-2xl md:text-t l text-right pt-4 pl-10 xl:pl-16 max-w-[70%] md:max-w-[100%] ml-auto'>Hi! I'm a front-end web engineer based in Chicago, IL.</p>
-                  <div className='pt-10 pl-10 flex justify-end'>
+                  <h1 className='ff-prata text-5xl xl:text-[72px] lg:text-[64px] md:text-5xl text-right'>DANIELLE<br/>CANCHOLA</h1>
+                  <p className='ff-poppins text-l xl:text-[21px] lg:text-[21px] md:text-lg text-right pt-4 pl-0 md:pl-6 xl:pl-16 max-w-[70%] md:max-w-[100%] ml-auto hero-description'>Hi! I'm a front-end web engineer based in Chicago, IL.</p>
+                  <div className='pt-4 md:pt-6 pl-10 flex justify-end'>
                     <Button href='#portfolio'>VIEW PORTFOLIO</Button>
                   </div>
                 </div>
               </div>
             </div>
           </section>
+          <Navigation items={navigation} lightSectionRef={heroRef} frostSectionRef={portfolioRef}></Navigation>
           {/* Portfolio Section */}
           <section id='portfolio' ref={portfolioRef} className='bg-[#7A6C82]'>
-            <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-20'>
+            <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-20 lg:px-[120px]'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-20 text-2xl md:text-3xl lg:text-4xl'>FEATURED WORK</h2>
               <div className='grid grid-cols-4 sm:grid-cols-12 gap-6'>
                 {projectCards.map((project, index) => (
@@ -103,7 +103,7 @@ export default function Home() {
               <div className='grid grid-cols-4 sm:grid-cols-12 gap-[32px] text-white ff-poppins col-start-2 col-span-10'>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
                   <div className='col-span-2'>
-                    <p className='font-medium'>2022 - Present</p>
+                    <p className='font-medium text-lg pb-[6px] md:pb-[0px]'>2022 - Present</p>
                   </div>
                   <div className='col-span-9'>
                     <p className='pb-4 text-lg font-medium'>Core Web Engineer&nbsp;&nbsp;◆&nbsp;&nbsp;Sprout Social</p>
@@ -118,7 +118,7 @@ export default function Home() {
                 </div>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
                   <div className='col-span-2'>
-                    <p className='font-medium'>2017 - 2022</p>
+                    <p className='font-medium text-lg pb-[6px] md:pb-[0px]'>2017 - 2022</p>
                   </div>
                   <div className='col-span-9'>
                     <p className='pb-4 text-lg font-medium'>Senior Interactive Developer&nbsp;&nbsp;◆&nbsp;&nbsp;TBWA\WorldHealth</p>
@@ -132,7 +132,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
-                  <div className='col-span-2'>
+                  <div className='col-span-2 text-lg pb-[6px] md:pb-[0px]'>
                     <p className='font-medium'>2017</p>
                   </div> 
                   <div className='col-span-9'>
@@ -145,7 +145,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
-                  <div className='col-span-2'>
+                  <div className='col-span-2 text-lg pb-[6px] md:pb-[0px]'>
                     <p className='font-medium'>2016</p>
                   </div>
                   <div className='col-span-9'>
@@ -157,16 +157,16 @@ export default function Home() {
                   </div>
                 </div>
                 <div className='col-span-4 sm:col-span-12'>
-                  <a href="/Danielle_Canchola_Resume.pdf" className='underline text-[#8acfd3]'>View PDF version</a>
+                  <a href="/Danielle_Canchola_Resume.pdf" className='underline text-[#bbecff]'>View PDF version</a>
                 </div>
               </div>
             </div>
           </section>
           {/* Contact Section */}
-          <section id='contact' className='bg-[#2c293e] py-[80px]'>
+          <section id='contact' className='bg-[#2c293e] px-[24px] pt-[60px] pb-[100px] md:py-[80px]'>
             <div className='max-w-7xl m-auto text-white text-center'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-6 text-2xl md:text-3xl lg:text-4xl'>LET'S CONNECT</h2>
-              <p className='ff-poppins text-lg'>Drop me a line via <a href='mailto:decanchola@gmail.com' className='text-[#8acfd3] underline'>email</a> or check out my social networks below:</p>
+              <p className='ff-poppins text-lg'>Drop me a line via <a href='mailto:decanchola@gmail.com' className='text-[#bbecff] underline'>email</a> or check out my social networks below:</p>
             </div>
           </section>
         </div>

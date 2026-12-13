@@ -15,7 +15,7 @@ export default function Button({
     <div className='ff-poppins'>
       <a
         href={href}
-        className={`${styles.btn} md:text-md lg:text-xl`}
+        className={`${styles.btn} text-sm md:text-lg lg:text-xl px-[16px] py-[8px] md:px-[21px] md:py-[8px] lg:py-[10px] hero-btn`}
         {...props}
       >
         {children}

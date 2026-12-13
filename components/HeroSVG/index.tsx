@@ -7,7 +7,7 @@ const HeroSVG = forwardRef<HTMLDivElement>((props, ref) => {
       <img
         src="/hero_image_small.svg"
         alt="Hero image"
-        className={`${styles.img} block md:hidden -mt-[75px]`}
+        className={`${styles.img} block md:hidden`}
       />
       <object
         type="image/svg+xml"
