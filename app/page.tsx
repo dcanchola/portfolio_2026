@@ -87,7 +87,7 @@ export default function Home() {
           <Navigation items={navigation} lightSectionRef={heroRef} frostSectionRef={portfolioRef}></Navigation>
           {/* Portfolio Section */}
           <section id='portfolio' ref={portfolioRef} className='bg-[#7A6C82]'>
-            <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-20 lg:px-[120px]'>
+            <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-20 lg:px-[140px]'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-20 text-2xl md:text-3xl lg:text-4xl'>FEATURED WORK</h2>
               <div className='grid grid-cols-4 sm:grid-cols-12 gap-6'>
                 {projectCards.map((project, index) => (
@@ -105,7 +105,7 @@ export default function Home() {
                   <div className='col-span-2'>
                     <p className='font-medium text-lg pb-[6px] md:pb-[0px]'>2022 - Present</p>
                   </div>
-                  <div className='col-span-9'>
+                  <div className='col-span-9 lg:pl-[32px]'>
                     <p className='pb-4 text-lg font-medium'>Core Web Engineer&nbsp;&nbsp;◆&nbsp;&nbsp;Sprout Social</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Drove front-end implementation of a marketing site homepage redesign, collaborating with cross-functional teams to achieve 81% trial and 20% demo conversion rates</li>
@@ -116,11 +116,11 @@ export default function Home() {
                     </ul>
                   </div>
                 </div>
-                <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12'>
+                <div className='col-span-4 sm:col-span-12 grid grid-cols-4 sm:grid-cols-12 lg:gap-[24px]'>
                   <div className='col-span-2'>
                     <p className='font-medium text-lg pb-[6px] md:pb-[0px]'>2017 - 2022</p>
                   </div>
-                  <div className='col-span-9'>
+                  <div className='col-span-9 lg:pl-[32px]'>
                     <p className='pb-4 text-lg font-medium'>Senior Interactive Developer&nbsp;&nbsp;◆&nbsp;&nbsp;TBWA\WorldHealth</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Developed and maintained client websites, web applications, and digital marketing assets for large-scale pharmaceutical campaigns and conferences</li>
@@ -135,7 +135,7 @@ export default function Home() {
                   <div className='col-span-2 text-lg pb-[6px] md:pb-[0px]'>
                     <p className='font-medium'>2017</p>
                   </div> 
-                  <div className='col-span-9'>
+                  <div className='col-span-9 lg:pl-[32px]'>
                     <p className='pb-4 text-lg font-medium'>Communication Technology Intern&nbsp;&nbsp;◆&nbsp;&nbsp;The Walt Disney Company</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Provided technology support for Walt Disney Parks & Resorts Public Aﬀairs, including web, content management systems, and intranet</li>
@@ -148,7 +148,7 @@ export default function Home() {
                   <div className='col-span-2 text-lg pb-[6px] md:pb-[0px]'>
                     <p className='font-medium'>2016</p>
                   </div>
-                  <div className='col-span-9'>
+                  <div className='col-span-9 lg:pl-[32px]'>
                     <p className='pb-4 text-lg font-medium'>Web Developer Intern&nbsp;&nbsp;◆&nbsp;&nbsp;Leo Burnett</p>
                     <ul className='list-disc pl-5'>
                       <li className='pb-2 leading-[1.6]'>Developed internal and external client websites using CMS and templating engines</li>

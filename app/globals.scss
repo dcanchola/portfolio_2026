@@ -52,3 +52,58 @@ body {
       padding-bottom: 112px;
     }
 }
+
+@media (min-width:1600px) {
+  .hero-section,
+  #portfolio > div,
+  #resume > div {
+    padding-inline: 0px;
+  }
+
+ .hero-section h1 {
+    font-size:84px;
+  }
+
+  h2 {
+    font-size:44px;
+  }
+
+  h3 {
+    font-size:24px;
+  }
+
+  h3 + p {
+    font-size:16px;
+  }
+
+  .hero-description {
+    font-size:28px;
+  }
+
+  #resume {
+    h2 {
+      grid-column-start: 1;
+      grid-column: span 12 / span 12;
+    }
+    p {
+      font-size:24px;
+    }
+
+    li {
+      font-size:18px;
+    }
+
+    h2 + div {
+      grid-column-start: 1;
+      grid-column: span 12 / span 12;
+    }
+    
+    a {
+      font-size:21px;
+    }
+  }
+
+  #contact p {
+    font-size:21px;
+  }
+}

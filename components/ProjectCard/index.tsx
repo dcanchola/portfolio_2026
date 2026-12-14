@@ -27,7 +27,7 @@ export default function ProjectCard({
             className={`col-span-6 text-white ff-poppins ${styles.card} ${visible ? styles.visible : ''}`}
             style={{ transitionDelay: `${index * 300}ms` }}
         >
-            <div className={`p-[18px] lg:p-[20px] ${styles.background}`}>
+            <div className={`p-[18px] lg:p-[30px] ${styles.background}`}>
                 <span className={`${styles.triangle} ${styles[bgCorner]}`} aria-hidden />
                 <div className={styles.imgContainer}>
                     <Link href={`/projects/${href}`}>
