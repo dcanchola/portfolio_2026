@@ -39,15 +39,15 @@ export default function Home() {
       title: 'Sprout Social Homepage',
       description: 'Sprout Social | 2025',
       imageUrl: '/project1_img.png',
-      categories: ['NextJS', 'GSAP'],
+      categories: ['Next.js'],
       bgCorner: 'top-right',
       href: 'sprout-homepage',
     },
     {
-      title: 'NextJS Template Engine',
+      title: 'Next.js Template Engine',
       description: 'Sprout Social | 2026',
       imageUrl: '/project2_img.png',
-      categories: ['NextJS'],
+      categories: ['Next.js'],
       bgCorner: 'bottom-right',
       href: 'nextjs-template-engine',
     },
@@ -55,7 +55,7 @@ export default function Home() {
       title: '2026 Year in Review',
       description: 'Sprout Social | 2026',
       imageUrl: '/project3_img.png',
-      categories: ['NextJS'],
+      categories: ['Next.js'],
       bgCorner: 'bottom-left',
       href: '2026-year-in-review',
     }
@@ -164,9 +164,13 @@ export default function Home() {
           </section>
           {/* Contact Section */}
           <section id='contact' className='bg-[#2c293e] px-[24px] pt-[60px] pb-[100px] md:py-[80px]'>
-            <div className='max-w-7xl m-auto text-white text-center'>
+            <div className='max-w-2xl m-auto text-white text-center'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-6 text-2xl md:text-3xl lg:text-4xl'>LET'S CONNECT</h2>
-              <p className='ff-poppins text-lg'>Drop me a line via <a href='mailto:decanchola@gmail.com' className='text-[#bbecff] underline'>email</a> or check out my social networks below:</p>
+              <p className='ff-poppins text-lg'>Thanks for visiting! I’m always happy to talk about building for the web. Reach out via <a href='mailto:decanchola@gmail.com' className='text-[#bbecff] underline'>email</a> or find me on the networks below:</p>
+              <ul className='flex flex-nowrap justify-center gap-[16px] pt-[24px]'>
+                <li><a href='https://www.linkedin.com/in/danielle-canchola/'><img src='/InBug-white.png' width='32'/></a></li>
+                <li><a href='https://github.com/dcanchola'><img src='/GitHub_Invertocat_White.png' width='32'/></a></li>
+              </ul>
             </div>
           </section>
         </div>
