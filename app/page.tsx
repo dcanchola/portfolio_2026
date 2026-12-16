@@ -86,7 +86,7 @@ export default function Home() {
           </section>
           <Navigation items={navigation} lightSectionRef={heroRef} frostSectionRef={portfolioRef}></Navigation>
           {/* Portfolio Section */}
-          <section id='portfolio' ref={portfolioRef} className='bg-[#7A6C82]'>
+          <section id='portfolio' ref={portfolioRef} className='bg-[#5f5466]'>
             <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-20 lg:px-[140px]'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-20 text-2xl md:text-3xl lg:text-4xl'>FEATURED WORK</h2>
               <div className='grid grid-cols-4 sm:grid-cols-12 gap-6'>
@@ -164,9 +164,9 @@ export default function Home() {
           </section>
           {/* Contact Section */}
           <section id='contact' className='bg-[#2c293e] px-[24px] pt-[60px] pb-[100px] md:py-[80px]'>
-            <div className='max-w-2xl m-auto text-white text-center'>
+            <div className='m-auto text-white text-center'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-6 text-2xl md:text-3xl lg:text-4xl'>LET'S CONNECT</h2>
-              <p className='ff-poppins text-lg'>Thanks for visiting! I’m always happy to talk about building for the web. Reach out via <a href='mailto:decanchola@gmail.com' className='text-[#bbecff] underline'>email</a> or find me on the networks below:</p>
+              <p className='ff-poppins text-lg'>Thanks for visiting! I'm always open to chat about building for the web.<br/>Reach out via <a href='mailto:decanchola@gmail.com' className='text-[#bbecff] underline'>email</a> or find me on the networks below:</p>
               <ul className='flex flex-nowrap justify-center gap-[16px] pt-[24px]'>
                 <li><a href='https://www.linkedin.com/in/danielle-canchola/'><img src='/InBug-white.png' width='32'/></a></li>
                 <li><a href='https://github.com/dcanchola'><img src='/GitHub_Invertocat_White.png' width='32'/></a></li>

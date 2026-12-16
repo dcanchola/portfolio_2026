@@ -108,14 +108,14 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
                 {items.map((item, i) => {
                     const isActive = i === activeIndex;
                     return <li key={item.text} ref={(el) => { itemRefs.current[i] = el; }} className={`flex flex-1 lg:flex-none justify-center lg:justify-end lg:text-right lg:w-full lg:pr-3 xl:pr-4 lg:border-r-2 ${animate ? 'transition-colors duration-300' : ''} ${inverted[i] ? 'lg:border-white border-[#7B7B7B]' : 'border-[#7B7B7B]'}`}>
-                        <Link href={item.url} onClick={() => setActiveIndex(i)} aria-current={isActive ? 'true' : undefined } className={`${animate ? 'transition-colors duration-300' : ''} text-[10px] ${styles['nav-link']} md:text-base ${isActive ? 'text-white font-bold' : 'text-white/70'} w-full lg:w-auto text-center lg:px-[0px] py-[14px] lg:py-[2px] lg:text-xs xl:text-sm ${inverted[i] ? 'lg:text-white' : 'lg:text-[#434343]'}`}>{item.text}</Link>
+                        <Link href={item.url} onClick={() => setActiveIndex(i)} aria-current={isActive ? 'true' : undefined } className={`${animate ? 'transition-colors duration-300' : ''} text-[10px] ${styles['nav-link']} md:text-base ${isActive ? 'text-white font-bold' : 'text-white/80'} w-full lg:w-auto text-center lg:px-[0px] py-[14px] lg:py-[2px] lg:text-xs xl:text-sm ${inverted[i] ? 'lg:text-white' : 'lg:text-[#434343]'}`}>{item.text}</Link>
                     </li>
                 })}
             </ul>
             {pointerTop !== null && (
                 <span aria-hidden style={{ top: pointerTop }} className={`hidden lg:block absolute left-[calc(100%-1px)] ${animate ? 'transition-[top] duration-300' : ''}`}>
                     <span className={`absolute left-0 top-0 h-[2px] w-[calc(var(--nav-right)+1px)] -translate-y-1/2 ${animate ? 'transition-colors duration-300' : ''} ${inverted[activeIndex] ? 'bg-white' : 'bg-[#7B7B7B]'}`} />
-                    <span className='absolute left-0 top-0 lg:size-[10px] xl:size-[12px] -translate-x-1/2 -translate-y-1/2 rotate-45 bg-[#6D9CB3]' />
+                    <span className={`absolute left-0 top-0 lg:size-[10px] xl:size-[12px] -translate-x-1/2 -translate-y-1/2 rotate-45 ${animate ? 'transition-colors duration-300' : ''} ${inverted[activeIndex] ? 'bg-[#ffffff]' : 'bg-[#145D76]'}`} />
                 </span>
             )}
         </div>
