@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 5534 5536" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <g transform="matrix(1,0,0,1,-6902,-613.470288)">
+    <style id="entrance-animation">
+  #headshot_diamond, #sky_diamond, #mauve_diamond, #aqua_diamond, #silver_diamond, #beige_diamond, #lavender_diamond { animation: diamond-in 1.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both; animation-timing-function: linear(0, 0.0975, 0.19, 0.2775, 0.36, 0.4375, 0.51, 0.5775, 0.64, 0.6975, 0.75, 0.7975, 0.84, 0.8775, 0.91, 0.9375, 0.96, 0.9775, 0.99, 0.9975, 1); }
+  #sky_diamond { animation-delay: 0.2s; }
+  #mauve_diamond { animation-delay: 0.4s; }
+  #aqua_diamond { animation-delay: 0.6s; }
+  #silver_diamond { animation-delay: 0.8s; }
+  #beige_diamond { animation-delay: 1s; }
+  #lavender_diamond { animation-delay: 1.2s; }
+  @keyframes diamond-in { from { opacity: 0; translate: 0 30px; } to { opacity: 1; translate: 0 0; } }
+  @media (prefers-reduced-motion: reduce) { #headshot_diamond, #sky_diamond, #mauve_diamond, #aqua_diamond, #silver_diamond, #beige_diamond, #lavender_diamond { animation: none; } }
+</style>
+<g transform="matrix(1,0,0,1,-6902,-613.470288)">
         <g transform="matrix(1.312537,0,0,6.332369,5748.858698,-31296.289374)">
             <g id="aqua_diamond" transform="matrix(0.755698,0,0,1.481026,1765.831904,-2540.860764)">
                 <g id="_-Rectangle-" serif:id="(Rectangle)" transform="matrix(0.918618,-0.097155,0.918618,0.097155,-6950.686216,5292.300465)">

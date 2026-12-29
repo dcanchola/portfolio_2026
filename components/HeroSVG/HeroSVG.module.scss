@@ -9,17 +9,8 @@
   max-width: 100%;
 }
 
-.object {
-  width: 280px;
-  height: auto;
-  aspect-ratio: 5534 / 5536;
-  max-width: 100%;
-  object-fit: contain;
-  /* Revealed by useAnimateDiamonds once the diamonds are hidden, to avoid a flash */
-  visibility: hidden;
-}
-
 .img {
+  display: block;
   width: 90%;
   height: auto;
   margin-left: -25%;
@@ -32,16 +23,10 @@
     justify-content: flex-start;
   }
 
-  .object {
+  .img {
     width: 100%;
-    max-width: none;
+    margin-left: 0;
+    min-height: 0;
+    aspect-ratio: 5534 / 5536;
   }
-}
-
-@media (min-width: 1024px) {
-   
-}
-
-@media (min-width: 1280px) {
-    
 }

@@ -12,6 +12,7 @@ const poppins = Poppins({
   variable: "--font-poppins",
   weight: ["400", "500", "600"],
   subsets: ["latin"],
+  display: "block",
 });
 
 export const metadata: Metadata = {
