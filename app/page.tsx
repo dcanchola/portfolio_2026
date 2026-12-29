@@ -3,7 +3,9 @@ import Button from '@/components/Button';
 import HeroSVG from '@/components/HeroSVG';
 import ProjectGrid from '@/components/ProjectGrid';
 import FadeInOnView from '@/components/FadeInOnView';
+import ResumeEntry from '@/components/ResumeEntry';
 import { projects } from './projects/projects';
+import { jobs } from './resume';
 
 export default function Home() {
   const navigation = [
@@ -59,61 +61,9 @@ export default function Home() {
             <div className='max-w-7xl m-auto px-6 md:px-10 pb-12 md:pb-25 lg:px-[140px]'>
               <h2 className='ff-prata text-white text-center pb-6 md:pb-10 lg:pb-12 pt-12 md:pt-25 text-left text-[28px] md:text-3xl lg:text-4xl'>RESUME</h2>
               <FadeInOnView className='grid grid-cols-4 sm:grid-cols-12 gap-[32px] text-white ff-poppins'>
-                <div className='col-span-4 sm:col-span-12 grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-x-6 lg:gap-x-10'>
-                  <div>
-                    <p className='font-medium text-lg pb-[6px] sm:pb-0'>2022 - Present</p>
-                  </div>
-                  <div>
-                    <p className='pb-4 text-lg font-medium'>Core Web Engineer&nbsp;&nbsp;◆ Sprout&nbsp;Social</p>
-                    <ul className='list-disc pl-5'>
-                      <li className='pb-2 leading-[1.6]'>Drove front-end implementation of a marketing site homepage redesign, collaborating with cross-functional teams to achieve 81% trial and 20% demo conversion rates</li>
-                      <li className='pb-2 leading-[1.6]'>Developed reusable template engine to support a large-scale suite of integration pages, enabling scalable page creation and accelerating rollout.</li>
-                      <li className='pb-2 leading-[1.6]'>Championed the rebuild of the marketing site navigation system, unifying multiple navigation variants while introducing TypeScript, automated testing, and performance optimizations</li>
-                      <li className='pb-2 leading-[1.6]'>Led web performance initiatives by establishing best practices and guiding the team toward more efficient development workflows</li>
-                      <li>Paired with fellow web engineers to identify and fix production bugs by participating in the team’s on-call support rotation</li>
-                    </ul>
-                  </div>
-                </div>
-                <div className='col-span-4 sm:col-span-12 grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-x-6 lg:gap-x-10'>
-                  <div>
-                    <p className='font-medium text-lg pb-[6px] sm:pb-0'>2017 - 2022</p>
-                  </div>
-                  <div>
-                    <p className='pb-4 text-lg font-medium'>Senior Interactive Developer&nbsp;&nbsp;◆ TBWA\WorldHealth</p>
-                    <ul className='list-disc pl-5'>
-                      <li className='pb-2 leading-[1.6]'>Developed and maintained client websites, web applications, and digital marketing assets for large-scale pharmaceutical campaigns and conferences</li>
-                      <li className='pb-2 leading-[1.6]'>Utilized HTML, CSS, Javascript, and JS frameworks to replicate pixel-perfect design mockups</li>
-                      <li className='pb-2 leading-[1.6]'>Took ownership of all agency digital assignments for designated brands and product launches</li>
-                      <li className='pb-2 leading-[1.6]'>Ran quality assurance tests and debugging to ensure cross-browser and cross-device functionality</li>
-                      <li>Collaborated with Project Managers across multiple brands and geographies to improve digital outreach and workflows</li>
-                    </ul>
-                  </div>
-                </div>
-                <div className='col-span-4 sm:col-span-12 grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-x-6 lg:gap-x-10'>
-                  <div className='text-lg pb-[6px] sm:pb-0'>
-                    <p className='font-medium'>2017</p>
-                  </div> 
-                  <div>
-                    <p className='pb-4 text-lg font-medium'>Communication Technology Intern&nbsp;&nbsp;◆ The Walt Disney Company</p>
-                    <ul className='list-disc pl-5'>
-                      <li className='pb-2 leading-[1.6]'>Provided technology support for Walt Disney Parks & Resorts Public Aﬀairs, including web, content management systems, and intranet</li>
-                      <li className='pb-2 leading-[1.6]'>Posted content to WDP&R intranet, ensuring sites were up-to-date</li>
-                      <li>Created intranet analytics reports to document webpage performance</li>
-                    </ul>
-                  </div>
-                </div>
-                <div className='col-span-4 sm:col-span-12 grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-x-6 lg:gap-x-10'>
-                  <div className='text-lg pb-[6px] sm:pb-0'>
-                    <p className='font-medium'>2016</p>
-                  </div>
-                  <div>
-                    <p className='pb-4 text-lg font-medium'>Web Developer Intern&nbsp;&nbsp;◆ Leo Burnett</p>
-                    <ul className='list-disc pl-5'>
-                      <li className='pb-2 leading-[1.6]'>Developed internal and external client websites using CMS and templating engines</li>
-                      <li>Produced wireframes and UI prototypes for internal web projects with an Agile approach</li>
-                    </ul>
-                  </div>
-                </div>
+                {jobs.map((job) => (
+                  <ResumeEntry key={job.title} {...job} />
+                ))}
                 <div className='col-span-4 sm:col-span-12'>
                   <a href="/Danielle_Canchola_Resume.pdf" className='underline text-[#bbecff]'>View PDF version</a>
                 </div>

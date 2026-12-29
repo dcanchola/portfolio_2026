@@ -1,0 +1,50 @@
+<svg viewBox="0 0 3446 2738" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,826.253849,-2628.304291)">
+        <g transform="matrix(1,0,0,1,5202.627204,272.08414)">
+            <g id="hm-pink_diamond" transform="matrix(0.738337,0,0,6.981105,-4965.198869,-32674.674158)">
+                <g id="hm-_-Rectangle-" serif:id="(Rectangle)" transform="matrix(0.918618,-0.097155,0.918618,0.097155,-9120.302053,4891.37875)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:rgb(225,221,229);"/>
+                </g>
+                <g id="hm-_-Rectangle-1" serif:id="(Rectangle)" transform="matrix(-0.918618,0.097155,-0.918618,-0.097155,9896.595075,5329.900787)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:rgb(194,185,203);fill-opacity:0.69;"/>
+                </g>
+            </g>
+            <g id="hm-lavender_diamond" transform="matrix(0.744717,0,0,7.041425,-6007.629852,-33387.198259)">
+                <g id="hm-_-Rectangle-2" serif:id="(Rectangle)" transform="matrix(0.918618,-0.097155,0.918618,0.097155,-7729.036014,5153.053903)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:rgb(208,201,214);"/>
+                </g>
+                <g id="hm-_-Rectangle-3" serif:id="(Rectangle)" transform="matrix(-0.918618,0.097155,-0.918618,-0.097155,11287.861113,5591.57594)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:rgb(182,177,199);"/>
+                </g>
+            </g>
+            <g id="hm-blue_diamond" transform="matrix(0.744717,0,0,7.041425,-5140.82606,-34367.6945)">
+                <g id="hm-_-Rectangle-4" serif:id="(Rectangle)" transform="matrix(0.918618,-0.097155,0.918618,0.097155,-6950.686216,5292.300465)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:url(#hm-_Linear1);"/>
+                </g>
+                <g id="hm-_-Rectangle-5" serif:id="(Rectangle)" transform="matrix(-0.918618,0.097155,-0.918618,-0.097155,12066.210911,5730.822502)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:url(#hm-_Linear2);"/>
+                </g>
+            </g>
+            <g id="hm-Background" transform="matrix(3.425762,0,0,3.425762,-36788.36261,-21984.830768)">
+                <g transform="matrix(0.291906,-0,-0,0.291906,8978.87387,7105.296156)">
+                    <use xlink:href="#hm-_Image3" x="1418.697" y="711.544" width="1306px" height="1306px"/>
+                </g>
+            </g>
+            <g id="hm-silver_diamond" transform="matrix(0.979833,0,0,4.727232,-6890.469148,-23582.270611)">
+                <g id="hm-_-Rectangle-6" serif:id="(Rectangle)" transform="matrix(0.694197,-0.143889,0.694197,0.143889,-5643.959937,5449.786281)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:url(#hm-_Linear4);"/>
+                </g>
+                <g id="hm-_-Rectangle-7" serif:id="(Rectangle)" transform="matrix(-0.694197,0.143889,-0.694197,-0.143889,8711.825007,6100.827807)">
+                    <path d="M4523.977,5826.841L3570.027,5826.841L3570.027,6780.791L4523.977,5826.841Z" style="fill:url(#hm-_Linear5);"/>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <linearGradient id="hm-_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(908.429212,-1310.622996,1310.622996,908.429212,3427.235226,6923.58251)"><stop offset="0" style="stop-color:rgb(37,145,178);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(197,200,229);stop-opacity:1"/></linearGradient>
+        <linearGradient id="hm-_Linear2" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(690.714742,-1065.19135,1065.19135,690.714742,3505.993102,6742.325917)"><stop offset="0" style="stop-color:rgb(186,192,237);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(17,137,153);stop-opacity:1"/></linearGradient>
+        <image id="hm-_Image3" width="1306px" height="1306px" xlink:href="/hero_photo.webp"/>
+        <linearGradient id="hm-_Linear4" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1015.628272,-1203.522074,1203.522074,1015.628272,3250.810506,7078.057177)"><stop offset="0" style="stop-color:rgb(200,212,220);stop-opacity:1"/><stop offset="0.49" style="stop-color:rgb(209,219,226);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(236,238,245);stop-opacity:1"/></linearGradient>
+        <linearGradient id="hm-_Linear5" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(332.669104,-1375.359418,1375.359418,332.669104,3669.962958,6680.854778)"><stop offset="0" style="stop-color:rgb(221,229,237);stop-opacity:1"/><stop offset="0.5" style="stop-color:rgb(207,217,228);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(164,180,203);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
