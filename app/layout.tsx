@@ -15,8 +15,20 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Danielle Canchola - Web Engineer",
+  title: {
+    default: "Danielle Canchola - Web Engineer",
+    template: "%s | Danielle Canchola",
+  },
   description: "A portfolio of work by Danielle Canchola, Chicago-based front-end web engineer.",
+  openGraph: {
+    title: "Danielle Canchola - Web Engineer",
+    description: "A portfolio of work by Danielle Canchola, Chicago-based front-end web engineer.",
+    type: "website",
+    siteName: "Danielle Canchola",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({

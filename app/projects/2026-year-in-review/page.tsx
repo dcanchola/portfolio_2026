@@ -1,9 +1,12 @@
 import Image from 'next/image';
+import { projectMetadata } from '../projects';
 import project3_1 from '@/public/project3_1.png';
 import project3_2 from '@/public/project3_2.png';
 import project3_3 from '@/public/project3_3.png';
 import project3_4 from '@/public/project3_4.png';
 import project3_5 from '@/public/project3_5.png';
+
+export const metadata = projectMetadata('2026-year-in-review');
 
 export default function YearInReview() {
     return (

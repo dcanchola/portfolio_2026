@@ -1,6 +1,9 @@
 import Image from 'next/image';
+import { projectMetadata } from '../projects';
 import project1_1 from '@/public/project1_1.png';
 import project1_2 from '@/public/project1_2.png';
+
+export const metadata = projectMetadata('sprout-homepage');
 
 export default function SproutHomepage() {
     return (

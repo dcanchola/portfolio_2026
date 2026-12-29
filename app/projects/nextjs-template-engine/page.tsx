@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { projectMetadata } from '../projects';
 import project2_1 from '@/public/project2_1.png';
 import project2_2 from '@/public/project2_2.png';
 import project2_3 from '@/public/project2_3.png';
@@ -10,6 +11,8 @@ const layoutImages = [
     { src: project2_3, alt: 'Influencer Marketing Reports feature page layout' },
     { src: project2_4, alt: 'Influencer Marketing Meta Advertising integrations page layout' },
 ]
+
+export const metadata = projectMetadata('nextjs-template-engine');
 
 export default function NextJSTemplateEngine() {
     return (
