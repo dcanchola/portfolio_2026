@@ -2,6 +2,8 @@
 
 My personal portfolio site, featuring selected front-end work from Sprout Social and my resume.
 
+https://www.daniellecanchola.dev/
+
 ## Built with
 
 - [Next.js 16](https://nextjs.org) (App Router) and React 19
