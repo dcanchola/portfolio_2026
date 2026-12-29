@@ -6,6 +6,7 @@ const prata = Prata({
   variable: "--font-prata",
   weight: "400",
   subsets: ["latin"],
+  display: "block",
 });
 
 const poppins = Poppins({

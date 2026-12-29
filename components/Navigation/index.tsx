@@ -103,7 +103,7 @@ export default function Navigation({items, lightSectionId, frostSectionId}: Navi
         <div
             ref={barRef}
             style={{ '--nav-top': `calc(min(${heroHeight}px, 100svh) - ${NAV_GAP}px)`, '--bar-h': `${barHeight}px`, '--nav-right': NAV_RIGHT } as React.CSSProperties}
-            className={`sticky top-0 -mt-(--bar-h) lg:fixed lg:mt-0 z-10 flex justify-center px-[12px] lg:top-(--nav-top) lg:left-auto lg:right-(--nav-right) lg:-translate-y-full lg:p-0 ${animate ? 'transition duration-300' : 'transition-opacity duration-500'} ${measured ? 'opacity-100' : 'opacity-0 pointer-events-none'} ${frosted ? 'bg-[#80758c]/60' : 'bg-[#80758c]'} backdrop-blur-md lg:bg-transparent lg:backdrop-blur-none`}
+            className={`sticky top-0 -mt-(--bar-h) lg:fixed lg:mt-0 z-10 flex justify-center px-[12px] lg:top-(--nav-top) lg:left-auto lg:right-(--nav-right) lg:-translate-y-full lg:p-0 ${animate ? 'transition duration-300' : 'transition-opacity duration-150'} ${measured ? 'opacity-100' : 'opacity-0 pointer-events-none'} ${frosted ? 'bg-[#80758c]/60' : 'bg-[#80758c]'} backdrop-blur-md lg:bg-transparent lg:backdrop-blur-none`}
         >
             <ul className='flex lg:flex-wrap justify-center items-center lg:w-[120px] gap-[16px] lg:gap-0'>
                 {items.map((item, i) => {
