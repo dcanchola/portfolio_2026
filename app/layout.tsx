@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Prata, Poppins } from "next/font/google";
-import "./globals.scss";
+import "./globals.css";
 
 const prata = Prata({
   variable: "--font-prata",
@@ -10,7 +10,7 @@ const prata = Prata({
 
 const poppins = Poppins({
   variable: "--font-poppins",
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
 });
 

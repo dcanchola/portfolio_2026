@@ -1,12 +1,17 @@
-import { forwardRef } from 'react';
+'use client';
+import { useRef } from 'react';
+import { useAnimateDiamonds } from '@/app/hooks/useAnimateDiamonds';
 import styles from './HeroSVG.module.scss';
 
-const HeroSVG = forwardRef<HTMLDivElement>((props, ref) => {
+export default function HeroSVG() {
+  const containerRef = useRef<HTMLDivElement>(null);
+  useAnimateDiamonds(containerRef);
+
   return (
-    <div ref={ref} className={styles.container}>
+    <div ref={containerRef} className={styles.container}>
       <img
         src="/hero_image_small.svg"
-        alt="Hero image"
+        alt="Diamond lockup with photo of Danielle Canchola"
         className={`${styles.img} block md:hidden`}
       />
       <object
@@ -15,12 +20,8 @@ const HeroSVG = forwardRef<HTMLDivElement>((props, ref) => {
         width="700"
         height="1000"
         className={`${styles.object} hidden md:block`}
-        aria-label="Animated Hero Image Logo"
+        aria-label="Diamond lockup with photo of Danielle Canchola"
       />
     </div>
   );
-});
-
-HeroSVG.displayName = 'HeroSVG';
-
-export default HeroSVG;
+}

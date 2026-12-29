@@ -1,5 +1,5 @@
 'use client';
-import { RefObject, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import styles from './Navigation.module.scss';
 import Link from 'next/link';
 
@@ -14,11 +14,11 @@ interface NavigationItem {
 type NavigationProps = {
     items: NavigationItem[];
     // Links turn white once they've scrolled past the bottom of this section
-    lightSectionRef?: RefObject<HTMLElement | null>;
-    frostSectionRef?: RefObject<HTMLElement | null>;
+    lightSectionId?: string;
+    frostSectionId?: string;
 }
 
-export default function Navigation({items, lightSectionRef, frostSectionRef}: NavigationProps) {
+export default function Navigation({items, lightSectionId, frostSectionId}: NavigationProps) {
     const itemRefs = useRef<(HTMLLIElement | null)[]>([]);
     const barRef = useRef<HTMLDivElement>(null);
     const [barHeight, setBarHeight] = useState(0);
@@ -31,13 +31,13 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
     const [pointerTop, setPointerTop] = useState<number | null>(null);
 
     useEffect(() => {
-        const section = lightSectionRef?.current;
+        const section = lightSectionId ? document.getElementById(lightSectionId) : null;
         if (!section) return;
 
         const observer = new ResizeObserver(() => setHeroHeight(section.offsetHeight));
         observer.observe(section);
         return () => observer.disconnect();
-    }, [lightSectionRef]);
+    }, [lightSectionId]);
 
     useEffect(() => {
         const bar = barRef.current;
@@ -50,11 +50,12 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
 
     useEffect(() => {
         const sections = items.map((item) => item.url.startsWith('#') ? document.getElementById(item.url.slice(1)) : null);
+        const lightSection = lightSectionId ? document.getElementById(lightSectionId) : null;
+        const frostSection = frostSectionId ? document.getElementById(frostSectionId) : null;
 
         const update = () => {
-            const section = lightSectionRef?.current;
-            if (section) {
-                const sectionBottom = section.getBoundingClientRect().bottom;
+            if (lightSection) {
+                const sectionBottom = lightSection.getBoundingClientRect().bottom;
                 // Link changes color once section edge passes its vertical center
                 const next = itemRefs.current.map((item) => {
                     if (!item) return false;
@@ -73,7 +74,7 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
                 if (el && el.getBoundingClientRect().top <= thumbBottom) nextActive = i;
             });
             setActiveIndex(nextActive);
-            setFrosted(frostSectionRef?.current ? frostSectionRef.current.getBoundingClientRect().top <= 0 : false);
+            setFrosted(frostSection ? frostSection.getBoundingClientRect().top <= 0 : false);
             setMeasured(true);
         };
 
@@ -85,7 +86,7 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
             window.removeEventListener('scroll', update);
             window.removeEventListener('resize', update);
         };
-    }, [items, lightSectionRef, frostSectionRef, heroHeight]);
+    }, [items, lightSectionId, frostSectionId, heroHeight]);
 
     useEffect(() => {
         if (!measured) return;
@@ -102,13 +103,13 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
         <div
             ref={barRef}
             style={{ '--nav-top': `calc(min(${heroHeight}px, 100svh) - ${NAV_GAP}px)`, '--bar-h': `${barHeight}px`, '--nav-right': NAV_RIGHT } as React.CSSProperties}
-            className={`sticky top-0 -mt-(--bar-h) lg:fixed lg:mt-0 z-10 flex justify-center px-[12px] lg:top-(--nav-top) lg:left-auto lg:right-(--nav-right) lg:-translate-y-full lg:p-0 ${animate ? 'transition duration-300' : 'transition-opacity duration-500'} ${measured ? 'opacity-100' : 'opacity-0 pointer-events-none'} ${frosted ? 'bg-[#5f5669]/60' : 'bg-[#5f5669]'} backdrop-blur-md lg:bg-transparent lg:backdrop-blur-none`}
+            className={`sticky top-0 -mt-(--bar-h) lg:fixed lg:mt-0 z-10 flex justify-center px-[12px] lg:top-(--nav-top) lg:left-auto lg:right-(--nav-right) lg:-translate-y-full lg:p-0 ${animate ? 'transition duration-300' : 'transition-opacity duration-500'} ${measured ? 'opacity-100' : 'opacity-0 pointer-events-none'} ${frosted ? 'bg-[#80758c]/60' : 'bg-[#80758c]'} backdrop-blur-md lg:bg-transparent lg:backdrop-blur-none`}
         >
-            <ul className='flex lg:flex-wrap justify-center items-center w-[calc(50%-20px)] lg:w-[120px] gap-[16px] lg:gap-0'>
+            <ul className='flex lg:flex-wrap justify-center items-center lg:w-[120px] gap-[16px] lg:gap-0'>
                 {items.map((item, i) => {
                     const isActive = i === activeIndex;
-                    return <li key={item.text} ref={(el) => { itemRefs.current[i] = el; }} className={`flex flex-1 lg:flex-none justify-center lg:justify-end lg:text-right lg:w-full lg:pr-3 xl:pr-4 lg:border-r-2 ${animate ? 'transition-colors duration-300' : ''} ${inverted[i] ? 'lg:border-white border-[#7B7B7B]' : 'border-[#7B7B7B]'}`}>
-                        <Link href={item.url} onClick={() => setActiveIndex(i)} aria-current={isActive ? 'true' : undefined } className={`${animate ? 'transition-colors duration-300' : ''} text-[10px] ${styles['nav-link']} md:text-base ${isActive ? 'text-white font-bold' : 'text-white/80'} w-full lg:w-auto text-center lg:px-[0px] py-[14px] lg:py-[2px] lg:text-xs xl:text-sm ${inverted[i] ? 'lg:text-white' : 'lg:text-[#434343]'}`}>{item.text}</Link>
+                    return <li key={item.text} ref={(el) => { itemRefs.current[i] = el; }} className={`ff-poppins flex flex-1 lg:flex-none justify-center lg:justify-end lg:text-right lg:w-full lg:pr-3 xl:pr-4 lg:border-r-2 ${animate ? 'transition-colors duration-300' : ''} ${inverted[i] ? 'lg:border-white border-[#7B7B7B]' : 'border-[#7B7B7B]'}`}>
+                        <Link href={item.url} onClick={() => setActiveIndex(i)} aria-current={isActive ? 'true' : undefined } className={`${animate ? 'transition-colors duration-300' : ''} text-[12px] ${styles['nav-link']} md:text-base ${isActive ? 'text-white font-semibold' : 'text-white/80'} w-full lg:w-auto text-center lg:px-[0px] py-[14px] lg:py-[2px] lg:text-xs xl:text-sm ${inverted[i] ? 'lg:text-white' : 'lg:text-[#434343]'}`}>{item.text}</Link>
                     </li>
                 })}
             </ul>
@@ -121,6 +122,3 @@ export default function Navigation({items, lightSectionRef, frostSectionRef}: Na
         </div>
     );
 }
-
-//#e4e9ec99
-//#c0d4de

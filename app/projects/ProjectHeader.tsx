@@ -1,22 +1,18 @@
 'use client';
 import { useSelectedLayoutSegment } from 'next/navigation';
 import styles from './layout.module.scss';
-
-const titles: Record<string, string> = {
-    'sprout-homepage': 'SPROUT SOCIAL HOMEPAGE',
-    'nextjs-template-engine': 'NEXTJS TEMPLATE ENGINE',
-    '2026-year-in-review': '2026 YEAR IN REVIEW',
-};
+import { projects } from './projects';
 
 export default function ProjectHeader() {
     const segment = useSelectedLayoutSegment();
+    const title = projects.find((project) => project.href === segment)?.title ?? '';
     return (
-        <div className='flex items-center gap-3 md:gap-5 px-6 md:px-0 pt-[60px] opacity-100 starting:opacity-0 transition-opacity duration-[0.8s] ease-out'>
-            <span className={`flex-1 h-px bg-[#8a8a8a] ${styles.lineLeft}`} aria-hidden />
-            <img src='/aqua_diamond.svg' alt='' aria-hidden className={`w-4 h-4 md:w-6 md:h-6 ${styles.diamondLeft}`} />
-            <h1 className='ff-prata text-[#434343] text-2xl md:text-4xl lg:text-[40px] text-center'>{segment ? titles[segment] : ''}</h1>
-            <img src='/aqua_diamond.svg' alt='' aria-hidden className={`w-4 h-4 md:w-6 md:h-6 ${styles.diamondRight}`} />
-            <span className={`flex-1 h-px bg-[#8a8a8a] ${styles.lineRight}`} aria-hidden />
+        <div className='flex flex-wrap md:flex-nowrap items-center gap-x-3 gap-y-6 md:gap-4 lg:gap-5 pt-[60px] opacity-100 starting:opacity-0 transition-opacity duration-[0.8s] ease-out'>
+            <span className={`flex-1 min-w-6 h-px bg-[#8a8a8a] ${styles.lineLeft}`} aria-hidden />
+            <img src='/aqua_diamond.svg' alt='' aria-hidden className={`w-4 h-4 lg:w-5 lg:h-5 ${styles.diamondLeft}`} />
+            <h1 className='ff-prata text-[#434343] text-3xl lg:text-[40px] text-center uppercase w-full md:w-auto order-first md:order-none'>{title}</h1>
+            <img src='/aqua_diamond.svg' alt='' aria-hidden className={`hidden md:block w-4 h-4 lg:w-5 lg:h-5 ${styles.diamondRight}`} />
+            <span className={`flex-1 min-w-6 h-px bg-[#8a8a8a] ${styles.lineRight}`} aria-hidden />
         </div>
     );
 }
