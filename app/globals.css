@@ -10,6 +10,10 @@
   --color-foreground: var(--foreground);
 }
 
+@theme {
+  --breakpoint-3xl: 100rem;
+}
+
 .ff-prata {
   font-family: var(--font-prata), sans-serif;
 }

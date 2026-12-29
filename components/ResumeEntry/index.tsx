@@ -5,7 +5,7 @@ export default function ResumeEntry({ dates, title, company, bullets }: Job) {
     const lastWord = titleWords.pop();
 
     return (
-        <div className='col-span-4 sm:col-span-12 grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-x-6 lg:gap-x-10'>
+        <div className='col-span-4 sm:col-span-12 grid grid-cols-1 sm:grid-cols-[160px_1fr] 3xl:grid-cols-[214px_1fr] gap-x-6 lg:gap-x-10'>
             <div>
                 <p className='font-medium text-lg pb-[6px] sm:pb-0'>{dates}</p>
             </div>
