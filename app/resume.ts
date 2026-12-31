@@ -11,11 +11,12 @@ export const jobs: Job[] = [
     title: 'Core Web Engineer',
     company: 'Sprout Social',
     bullets: [
-      'Drove front-end implementation of a marketing site homepage redesign, collaborating with cross-functional teams to achieve 81% trial and 20% demo conversion rates',
-      'Developed reusable template engine to support a large-scale suite of integration pages, enabling scalable page creation and accelerating rollout.',
-      'Championed the rebuild of the marketing site navigation system, unifying multiple navigation variants while introducing TypeScript, automated testing, and performance optimizations',
-      'Led web performance initiatives by establishing best practices and guiding the team toward more efficient development workflows',
-      'Paired with fellow web engineers to identify and fix production bugs by participating in the team’s on-call support rotation',
+      'Championed a marketing site navigation rebuild that consolidated multiple variants into a shared architecture, expanded TypeScript adoption, and established automated testing with Jest',
+      'Built a reusable Next.js template engine that streamlined development workflows and supported scalable creation of integration pages',
+      'Led front-end implementation of a marketing site homepage redesign, delivering conversion-focused experiences in collaboration with cross-functional teams',
+      'Drove web performance initiatives that improved Core Web Vitals, Lighthouse scores, and overall site speed',
+      'Co-developed the Contentful foundation as the marketing site transitioned from WordPress/Twig/AMP to Next.js. Built content models, reusable templates, and components that gave marketing greater independence in publishing and managing content',
+      "Contributed reusable components to a shared UI kit, partnering with designers and reviewing teammates' code to promote consistent UI patterns and stronger design-to-development handoffs"
     ],
   },
   {
@@ -23,11 +24,11 @@ export const jobs: Job[] = [
     title: 'Senior Interactive Developer',
     company: 'TBWA\\WorldHealth',
     bullets: [
-      'Developed and maintained client websites, web applications, and digital marketing assets for large-scale pharmaceutical campaigns and conferences',
-      'Utilized HTML, CSS, Javascript, and JS frameworks to replicate pixel-perfect design mockups',
-      'Took ownership of all agency digital assignments for designated brands and product launches',
-      'Ran quality assurance tests and debugging to ensure cross-browser and cross-device functionality',
-      'Collaborated with Project Managers across multiple brands and geographies to improve digital outreach and workflows',
+      'Owned all email and banner ad development across 5+ pharmaceutical brands as the agency’s primary developer for those channels',
+      'Built and tested responsive HTML emails in Litmus for consistent rendering across Outlook, Gmail, Apple Mail and mobile clients',
+      'Developed animated HTML5 banner ads with scrolling safety information in multiple standard sizes and within strict file-size limits',
+      'Delivered and maintained client websites and web applications for pharmaceutical campaigns and medical conferences',
+      'Partnered with project managers and creative teams across brands and regions to scope work and improve development workflows',
     ],
   },
   {
